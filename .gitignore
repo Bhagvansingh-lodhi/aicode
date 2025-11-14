@@ -1,0 +1,45 @@
+# ====================================
+# Node.js + Express + AI Reviewer
+# ====================================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependency folders
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Optional build/cache files
+dist/
+build/
+.cache/
+.tmp/
+
+# IDE related
+.vscode/
+.idea/
+
+# Render or deployment artifacts
+render.yaml
+
+# TypeScript (if you add TS later)
+*.tsbuildinfo
+
+# Lock files (optional)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
